@@ -9,9 +9,10 @@ This overlay allows players to accurately use the map terrain markings, intel, m
 
 This tool is not for precision fire, but replaces the repetitive task of copying azimuths and distances by hand to get those initial rounds into the spotters field of view where they can then walk them in. This workflow has been tested and it is accurate.
 
-
-_How it Works:_
-
+**How it Works:**
 The tool measures pixel distances and azimuth between the gun and target markers with high school trigonometry. Setting the scale tool size via 
 the slider bar tells the overlay how many pixels equals 1 in-game meter then it converts those distances. If you choose to, wind offsets are 
 lastly applied and the solution adjusted so after accounting for wind, your rounds will still land on/near the target marker.
+
+**About the project:**
+I originally conceived of this tool many years ago now, even before wind was added into the game. I just lacked the skills to put it together until now. This is also my first Unity project, so you developers out there forgive any egregious mistakes I may have made. I'm an aerospace engineer by trade, not a game dev :). I fully intend for this to be open sourced to the community as much as possible and that means **both** factions. Please follow the license so it remains open sourced to the community. All data herein has been sourced by me or with assistance of others and I have not taken anyone's proprietary data from secure sources. I will review and potentially accept pull requests for bug fixes, new features, etc. If you have wind offset or dispersion data I can incorporate, please send a source as well so I can verify it by some means. 
