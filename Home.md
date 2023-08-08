@@ -1,4 +1,4 @@
-Welcome to the Foxhole-Artillery-Overlay (Project BARB) wiki!
+Welcome to the Foxhole Artillery Overlay (Project BARB) wiki!
 
 The purpose of this tool is to replace the existing, generic, artillery calculators out there with an always accessible tool that utilizes the available game map by overlaying on top of it (like a 2 layer cake) yet still allowing you to play Foxhole underneath via transparency. 
 
