@@ -10,6 +10,7 @@ This overlay allows players to accurately use the map terrain markings, intel, m
 This tool is not for precision fire, but replaces the repetitive task of copying azimuths and distances by hand to get those initial rounds into the spotters field of view where they can then walk them in. This workflow has been tested and it is accurate.
 
 _How it Works:_
+
 The tool measures pixel distances and azimuth between the gun and target markers with high school trigonometry. Setting the scale tool size via 
 the slider bar tells the overlay how many pixels equals 1 in-game meter then it converts those distances. If you choose to, wind offsets are 
 lastly applied and the solution adjusted so after accounting for wind, your rounds will still land on/near the target marker.
