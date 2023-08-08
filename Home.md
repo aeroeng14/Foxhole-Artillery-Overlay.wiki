@@ -2,7 +2,7 @@ Welcome to the Foxhole-Artillery-Overlay (Project BARB) wiki!
 
 The purpose of this tool is to replace the existing, generic, artillery calculators out there with an always accessible tool that utilizes the available game map by overlaying on top of it (like a 2 layer cake) yet still allowing you to play Foxhole underneath via transparency. 
 
-**It does not interact with the Foxhole game client in any way except through you, the player, via mouse. **
+**It does not interact with the Foxhole game client in any way except through you, the player, via mouse.**
 There are no hacks, no back doors, and no black magic (except the win32 api calls for the transparency functionality).
 
 This overlay allows players to accurately use the map terrain markings, intel, map posts, and their own position in determining initial firing solutions. **It does not replace the spotter, but acts as a supporting tool for gun crews.** It works across whole maps as well.
