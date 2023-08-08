@@ -9,6 +9,7 @@ This overlay allows players to accurately use the map terrain markings, intel, m
 
 This tool is not for precision fire, but replaces the repetitive task of copying azimuths and distances by hand to get those initial rounds into the spotters field of view where they can then walk them in. This workflow has been tested and it is accurate.
 
+
 _How it Works:_
 
 The tool measures pixel distances and azimuth between the gun and target markers with high school trigonometry. Setting the scale tool size via 
