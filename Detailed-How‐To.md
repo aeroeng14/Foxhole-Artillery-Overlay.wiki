@@ -1,5 +1,7 @@
 If you want a visual how-to guide, see the Youtube video I put together [here](https://youtu.be/Kc3xjj2AQkU). 
 
+![arty_overlay_example](https://github.com/aeroeng14/Foxhole-Artillery-Overlay/assets/36874959/66384802-5b5d-4e94-bfbe-a351a4600961)
+
 How to Use:
 1. Click the gray gun icon to expand the rest of the menus. (Clicking again will reset all settings and minimize to play the game.)
 
