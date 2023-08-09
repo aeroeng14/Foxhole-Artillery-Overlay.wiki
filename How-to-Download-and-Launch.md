@@ -1,6 +1,6 @@
 There is nothing to install for this tool to function. Just download the latest release .zip file and you're good to go. 
 
-To find the Releases page, first go to the 'Code' tab along the top (Fig 1). Then Releases along the right side.
+To find the Releases page, first go to the 'Code' tab along the top of GitHub (Fig 1). Then Releases is along the right side.
 
 ![install 1](https://github.com/aeroeng14/Foxhole-Artillery-Overlay/assets/36874959/2783f78e-9eb9-4092-b8a6-1a5560cc77f0)
 
