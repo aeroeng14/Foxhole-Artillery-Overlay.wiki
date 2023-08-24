@@ -8,3 +8,12 @@ Answer: Click on any UI element and use Alt + Enter. This is the hotkey to switc
 **Question: Does this overlay interact with Foxhole in any way?**
 
 Answer: No. This is entirely separate and the only way it interacts with anything is through you, the user. The adjustable grid scale is how we convert screen pixel values from your monitor into in-game meters for measurement. 
+
+
+**Question: The overlay icons and markers clutter my screen when I'm not in the map mode. Can't you do anything about this?**
+
+Answer: Yes. That has been a heavily requested feature and one in active development at this time, slated for the next milestone release.
+
+**Question: I'm trying to use storm cannons or the intelligence center and it's hard to match the grid scale while measuring large distances. How am I supposed to use this?**
+
+Answer: Another in development feature is the ability to scale based on the map hex size itself. Then, you will match to that versus the smaller 3x3 grid currently available. Planned for the next milestone release.
