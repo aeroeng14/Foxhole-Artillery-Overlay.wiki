@@ -12,8 +12,8 @@ Answer: No. This is entirely separate and the only way it interacts with anythin
 
 **Question: The overlay icons and markers clutter my screen when I'm not in the map mode. Can't you do anything about this?**
 
-Answer: Yes. That has been a heavily requested feature and one in active development at this time, slated for the next milestone release.
+Answer: Yes. That has been a heavily requested feature and as of v1.1 implemented. Click the 'eye' icon button to hide interactable UI elements. The button functions better than a dedicated hotkey, _trust me_.
 
 **Question: I'm trying to use storm cannons or the intelligence center and it's hard to match the grid scale while measuring large distances. How am I supposed to use this?**
 
-Answer: Another in development feature is the ability to scale based on the map hex size itself. Then, you will match to that versus the smaller 3x3 grid currently available. Planned for the next milestone release.
+Answer: A larger grid scale is now available as of v1.1. Go to the options panel to select it.
