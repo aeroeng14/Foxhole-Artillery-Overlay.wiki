@@ -1,6 +1,6 @@
 Welcome to the Foxhole Artillery Overlay (Project BARB) wiki!
 
-***NOTE* The overlay's wind offset feature is currently not compatible with the upcoming weather changes in Update 57 (4 wind tiers instead of 7, yada, yada...). I have the tools ready to begin testing once the update drops, but for now, just use the az/distance measuring feature. Thank you.**
+**NOTE: The overlay's wind offset feature is currently not compatible with the upcoming weather changes in Update 57 (4 wind tiers instead of 7, yada, yada...). I have the tools ready to begin testing once the update drops, but for now, just use the az/distance measuring feature. Thank you.**
 
 The purpose of this tool is to replace the existing, generic, artillery calculators out there with an always accessible tool that utilizes the available game map by overlaying on top of it (like a 2 layer cake) yet still allowing you to play Foxhole underneath via transparency. 
 
